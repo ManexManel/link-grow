@@ -53,7 +53,7 @@ export const ComparisonSection = () => {
           {/* NEW WAY */}
           <div className="bg-brand-blue/5 p-8 md:p-16 relative group overflow-hidden">
             <div className="absolute top-0 right-0 p-8">
-               <div className="px-4 py-2 rounded-full bg-brand-blue text-white text-[9px] uppercase tracking-[0.2em] font-display font-bold">Recommended</div>
+               <div className="px-4 py-2 rounded-full bg-brand-blue text-white text-xs uppercase tracking-[0.2em] font-display font-bold">Recommended</div>
             </div>
             
             <div className="flex items-center gap-4 mb-12">
@@ -78,7 +78,7 @@ export const ComparisonSection = () => {
               </p>
               <button 
                 onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-                className="flex items-center gap-3 text-[10px] uppercase tracking-widest text-brand-blue font-bold group/btn"
+                className="flex items-center gap-3 text-xs uppercase tracking-widest text-brand-blue font-bold group/btn"
               >
                 Migration en 72h <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-2 transition-transform" />
               </button>

@@ -80,7 +80,7 @@ export const InteractiveQualifier = () => {
         
         {/* Left: Copy & Context */}
         <div className="flex-1 space-y-8 lg:pr-12 lg:border-r border-white/5">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-brand-blue/20 bg-brand-blue/5 text-brand-blue-light text-[10px] uppercase tracking-[0.25em]">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-brand-blue/20 bg-brand-blue/5 text-brand-blue-light text-xs uppercase tracking-[0.25em]">
             <Sparkles className="w-3 h-3" /> Étude Stratégique
           </div>
           
@@ -136,7 +136,7 @@ export const InteractiveQualifier = () => {
                   transition={{ duration: 0.4, ease: "easeOut" }}
                   className="flex flex-col h-full py-8"
                 >
-                  <p className="text-[10px] uppercase tracking-[0.2em] text-brand-blue-light font-display mb-4">Étape {step} sur 3</p>
+                  <p className="text-xs uppercase tracking-[0.2em] text-brand-blue-light font-display mb-4">Étape {step} sur 3</p>
                   <h3 className="text-xl md:text-2xl font-display mb-2 text-white/90">{currentQ.title}</h3>
                   <p className="text-sm text-white/40 mb-8 font-light">{currentQ.subtitle}</p>
 
@@ -176,7 +176,7 @@ export const InteractiveQualifier = () => {
                 >
                   <div className="bg-gradient-to-br from-brand-blue/20 to-transparent border border-brand-blue/30 p-6 flex flex-col md:flex-row items-start md:items-center justify-between rounded-xl mb-8 relative overflow-hidden backdrop-blur-md">
                     <div>
-                      <p className="text-[10px] uppercase tracking-[0.2em] text-brand-blue-light font-display mb-2">Impact Projeté</p>
+                      <p className="text-xs uppercase tracking-[0.2em] text-brand-blue-light font-display mb-2">Impact Projeté</p>
                       <div className="text-3xl font-display text-white mb-1">{calculateROI().roi}× ROI</div>
                       <p className="text-xs text-white/60 font-light">
                         Estimation : <span className="text-white/90 font-medium">{calculateROI().projected}€</span> générés en {calculateROI().months} mois

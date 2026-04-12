@@ -13,7 +13,7 @@ export const ProblemMirror = () => {
           viewport={{ once: true }}
           className="text-center mb-16 md:mb-24"
         >
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-red-500/20 bg-red-500/5 text-red-500 text-[10px] uppercase tracking-[0.3em] mb-8 font-display">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-red-500/20 bg-red-500/5 text-red-500 text-xs uppercase tracking-[0.3em] mb-8 font-display">
             <ShieldAlert className="w-3.5 h-3.5" /> Le Diagnostic Réel
           </div>
           <h2 className="text-4xl md:text-7xl font-display leading-[1.1] mb-8">

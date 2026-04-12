@@ -1,27 +1,32 @@
 import { motion } from 'framer-motion';
-import { Plus, Minus } from 'lucide-react';
+import { Plus } from 'lucide-react';
 import { useState } from 'react';
+import { InteractiveHoverButton } from '../ui/interactive-hover-button';
 
 const FAQS = [
   {
-    q: "Comment Link&Grow garantit-il mon ROI ?",
-    a: "Nous ne travaillons que sur des modèles validés. Notre diagnostic initial identifie si votre marché B2B a un potentiel de conversion inexploité. Si nous ne voyons pas de chemin clair vers un ×10 ROI, nous ne prendrons pas votre projet."
+    q: "Vous travaillez avec quel type d'entreprises ?",
+    a: "Nous accompagnons des PME et ETI dans des secteurs variés — santé, tech, industrie, services B2B. Nos clients sont à Porto, Lisbonne, Paris et au-delà."
   },
   {
-    q: "En quoi êtes-vous différents d'une agence SEO classique ?",
-    a: "Une agence SEO vend des mots-clés. Nous vendons des rendez-vous. Nous combinons l'AEO (IA) pour la visibilité et le CRO (Conversion) pour le closing. On ne s'arrête pas au trafic."
+    q: "Combien de temps avant les premiers résultats ?",
+    a: "Les premières données arrivent dès 30 jours. Les résultats significatifs se construisent sur 3 à 6 mois avec notre méthodologie Growth Process."
   },
   {
-    q: "72 heures pour livrer, est-ce vraiment possible ?",
-    a: "OUI. Nous avons standardisé une infrastructure de conversion propriétaire. Ce n'est pas du développement sur mesure lent, c'est de l'ingénierie de croissance modulaire et ultra-performante."
+    q: "Quelle est la différence avec une agence classique ?",
+    a: "Nous ne vendons pas des services — nous livrons des résultats. Chaque action est mesurée par des KPIs définis en amont."
   },
   {
-    q: "Mon site sera-t-il vraiment cité par Perplexity et ChatGPT ?",
-    a: "C'est l'essence même de l'AEO. Nous injectons les couches techniques (JSON-LD, sémantique, llms.txt) qui permettent aux IA de vous identifier comme l'autorité absolue sur votre niche."
+    q: "Utilisez-vous HubSpot ?",
+    a: "Oui. Nous sommes partenaires HubSpot certifiés. Nous implémentons aussi d'autres CRM selon vos besoins."
   },
   {
-    q: "Quel est le premier pas pour commencer ?",
-    a: "Le call de 15 minutes. C'est un audit sans filtre de vos chiffres actuels. Vous repartirez avec un plan d'action, que vous travailliez avec nous ou non."
+    q: "Comment se passe le premier contact ?",
+    a: "Une session de diagnostic digital gratuite de 30 minutes avec João Oliveira ou un de nos consultants seniors."
+  },
+  {
+    q: "Avez-vous des bureaux en France ?",
+    a: "Oui — nous sommes présents à Paris. Nous accompagnons des entreprises françaises avec une équipe bilingue portugais-français."
   }
 ];
 
@@ -37,11 +42,11 @@ export const AEOFAQ = () => {
           viewport={{ once: true }}
           className="mb-16"
         >
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/5 text-white/60 text-[10px] uppercase tracking-[0.25em] mb-6 font-display">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/5 text-white/60 text-xs uppercase tracking-[0.25em] mb-6 font-display">
             Foire aux questions
           </div>
           <h2 className="text-4xl md:text-5xl font-display mb-6">Réponses directes.</h2>
-          <p className="text-white/40 font-light text-lg">Tout ce que vous (et l'IA) devez savoir avant de passer à l'action.</p>
+          <p className="text-white/40 font-light text-lg">Tout ce que vous devez savoir avant de passer à l'action.</p>
         </motion.div>
 
         <div className="space-y-4">
@@ -59,7 +64,9 @@ export const AEOFAQ = () => {
               >
                 <span className="font-display text-lg md:text-xl text-white/90 group-hover:text-white transition-colors" itemProp="name">{faq.q}</span>
                 <span className="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-white/40 group-hover:text-brand-blue transition-all">
-                  {openIndex === i ? <Minus className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
+                  <motion.div animate={{ rotate: openIndex === i ? 45 : 0 }} transition={{ duration: 0.3, ease: 'easeInOut' }}>
+                     <Plus className="w-4 h-4" />
+                  </motion.div>
                 </span>
               </button>
               
@@ -83,7 +90,10 @@ export const AEOFAQ = () => {
           viewport={{ once: true }}
           className="mt-12 text-center"
         >
-          <p className="text-sm text-white/20 uppercase tracking-widest font-display">L'IA ne fait pas de suppositions. Elle cite les faits.</p>
+          <InteractiveHoverButton className="w-full max-w-sm py-6 active:scale-95" onClick={() => window.dispatchEvent(new CustomEvent('open-modal'))}>
+             Planifier un entretien gratuit
+          </InteractiveHoverButton>
+          <p className="text-base text-white/20 uppercase tracking-widest font-display pt-6">Transparence et engagement de résultats.</p>
         </motion.div>
       </div>
     </section>

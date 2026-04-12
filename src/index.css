@@ -24,6 +24,10 @@
   h1, h2, h3, h4, h5, h6 {
     @apply font-display font-medium tracking-tight;
   }
+
+  section {
+    scroll-margin-top: 120px;
+  }
 }
 
 @layer components {
@@ -32,7 +36,7 @@
   }
   
   .glass-card {
-    @apply bg-white/[0.02] backdrop-blur-3xl border border-white/[0.05] rounded-[2rem] p-10 shadow-2xl transition-all duration-500;
+    @apply bg-white/[0.02] backdrop-blur-3xl border border-white/[0.05] rounded-[2rem] p-10 shadow-2xl transition-all duration-500 hover:border-brand-blue/20;
   }
   
   .text-glow-blue {
@@ -90,4 +94,10 @@ html.lenis, html.lenis body {
 
 .lenis.lenis-scrolling iframe {
   pointer-events: none;
+}
+
+@keyframes border-beam {
+  100% {
+    offset-distance: 100%;
+  }
 }

@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils"
 // ── Liquid Glass Button ──────────────────────────────────────────────────────
 
 const liquidbuttonVariants = cva(
-  "inline-flex items-center transition-all justify-center cursor-pointer gap-2 whitespace-nowrap rounded-full text-sm font-medium disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 outline-none",
+  "inline-flex items-center group transition-all justify-center cursor-pointer gap-2 whitespace-nowrap rounded-full text-sm font-medium disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 outline-none",
   {
     variants: {
       variant: {
@@ -69,6 +69,10 @@ function LiquidButton({
         <div className="absolute inset-0 z-0 h-full w-full rounded-full
           shadow-[0_0_6px_rgba(0,0,0,0.03),0_2px_6px_rgba(0,0,0,0.08),inset_3px_3px_0.5px_-3px_rgba(255,255,255,0.18),inset_-3px_-3px_0.5px_-3px_rgba(255,255,255,0.08),inset_1px_1px_1px_-0.5px_rgba(255,255,255,0.25),inset_-1px_-1px_1px_-0.5px_rgba(255,255,255,0.12),inset_0_0_6px_6px_rgba(255,255,255,0.04),inset_0_0_2px_2px_rgba(255,255,255,0.04),0_0_12px_rgba(0,71,204,0.2)]
           border border-white/10 bg-white/5 backdrop-blur-md transition-all duration-300" />
+        {/* Shimmer effect on hover */}
+        <div className="absolute inset-0 w-full h-full rounded-full overflow-hidden z-[5] pointer-events-none">
+           <div className="absolute top-0 -left-[150%] h-full w-2/3 block transform -skew-x-12 bg-gradient-to-r from-transparent via-white/20 to-transparent opacity-0 transition-all duration-[800ms] ease-in-out group-hover:left-[150%] group-hover:opacity-100" />
+        </div>
         <span className="pointer-events-none relative z-10">{children}</span>
         <GlassFilter />
       </Comp>

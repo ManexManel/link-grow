@@ -48,7 +48,7 @@ export const ProcessSection = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
             >
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/5 text-white/60 text-[10px] uppercase tracking-[0.25em] mb-6">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/5 text-white/60 text-xs uppercase tracking-[0.25em] mb-6">
                 Le Processus
               </div>
               <h2 className="text-4xl md:text-5xl font-display leading-tight mb-6">
@@ -98,8 +98,8 @@ export const ProcessSection = () => {
                       </div>
                     </div>
                     <div className="text-brand-blue-light font-display text-[11px] uppercase tracking-widest mb-2">{step.time}</div>
-                    <h3 className="text-2xl font-display mb-4">{step.title}</h3>
-                    <p className="text-white/40 font-light leading-relaxed">
+                    <h3 className="text-xl font-display mb-6 line-clamp-2 overflow-hidden" title={step.title}>{step.title}</h3>
+                    <p className="text-base text-white/40 font-light mb-8 leading-relaxed line-clamp-3 overflow-hidden" title={step.desc}>
                       {step.desc}
                     </p>
                   </div>
