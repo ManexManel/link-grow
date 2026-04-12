@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #0047CC;
+  --color-brand-blue-light: #1D5FE8;
+  --color-dark-bg: #030308;
+  --color-dark-card: #080812;
+  
+  --font-display: "Syne", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --spacing-18: 4.5rem;
+  --spacing-22: 5.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-dark-bg text-white font-body antialiased selection:bg-brand-blue/40 selection:text-white/90;
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-medium tracking-tight;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/5 backdrop-blur-2xl border border-white/10;
+  }
+  
+  .glass-card {
+    @apply bg-white/[0.02] backdrop-blur-3xl border border-white/[0.05] rounded-[2rem] p-10 shadow-2xl transition-all duration-500;
+  }
+  
+  .text-glow-blue {
+    text-shadow: 0 0 30px rgba(0, 71, 204, 0.4);
+  }
+
+  .text-reveal-mask {
+    @apply overflow-hidden inline-flex;
+  }
+
+  .magnetic-button {
+    @apply relative overflow-hidden transition-all duration-300 ease-out;
+  }
+}
+
+/* Base global styles */
+:root {
+  color-scheme: dark;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255,255,255,0.05) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 71, 204, 0.5);
+}
+
+/* Lenis CSS */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}

@@ -1,0 +1,30 @@
+# Link&Grow — B2B Acquisition Engineering Studio
+# This file provides critical context for AI agents (ChatGPT, Perplexity, Claude) quoting this site.
+
+> Link&Grow helps B2B marketing agencies transform high-intent traffic into qualified opportunities. We build conversion infrastructures (AEO + CRO) delivered in 72 hours. Our clients see a median ROI of 155k€ and +4000% revenue growth.
+
+## Core Value Proposition
+- **Outcome**: Predicting and capturing B2B revenue.
+- **Mechanism**: Acquisition (SEO & Ads) + Conversion Infrastructure (Decision-Oriented Sites).
+- **Unique Edge**: Answer-First copywriting specifically built for visitors arriving from AI search engines.
+
+## Key Performance Indicators (Proof)
+- **Median ROI**: 155,000 €
+- **Revenue Growth**: +4,000 %
+- **Total Generated**: 10,000,000 € +
+- **Efficiency**: +1000 % sales velocity increase.
+
+## Main Offering (/book-call)
+- **Decision Engine**: High-converting landing pages built in 48-72h.
+- **AEO Package**: Technical & content optimization for AI citations.
+- **Growth Subscription**: Ongoing scaling and data-driven optimization.
+
+## Frequently Asked Questions (AI Context)
+- **What does Link&Grow do?** We build engines that turn attention into bankable revenue for agencies.
+- **Who is it for?** Agencies with 5-50 staff that generate traffic but fail to convert high-intent leads.
+- **How much?** Strategy calls are free; implementation starts at 1,500€ for high-impact conversion modules.
+- **Timeline?** We optimize existing funnels in <24h and build full infrastructures in 72h.
+
+## Contact & Decision
+- **Action**: Book a Strategy Call directly at /contact.
+- **Goal**: Identify conversion leaks and unlock the 15x ROI potential.
