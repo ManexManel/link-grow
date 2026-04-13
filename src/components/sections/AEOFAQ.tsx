@@ -10,7 +10,7 @@ const FAQS = [
   },
   {
     q: "Combien de temps avant les premiers résultats ?",
-    a: "Les premières données arrivent dès 30 jours. Les résultats significatifs se construisent sur 3 à 6 mois avec notre méthodologie Growth Process."
+    a: "Les premières données arrivent dès 30 jours. Les résultats significatifs se construisent sur 3 à 6 mois avec notre méthodologie Inbound Infrastructure."
   },
   {
     q: "Quelle est la différence avec une agence classique ?",

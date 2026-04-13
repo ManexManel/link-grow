@@ -9,7 +9,7 @@ const QUESTIONS = [
     subtitle: 'Sélectionnez la priorité absolue de votre cycle de vente actuel.',
     options: [
       { id: 'leads', icon: <Target className="w-6 h-6" />, label: 'Acquisition de leads', desc: 'Générer un volume qualifié' },
-      { id: 'convert', icon: <Zap className="w-6 h-6" />, label: 'Taux de conversion', desc: 'Transformer les prospects en clients' },
+      { id: 'convert', icon: <Zap className="w-6 h-6" />, label: 'Performance des leads', desc: 'Maximiser le revenu par prospect' },
       { id: 'retain', icon: <RefreshCw className="w-6 h-6" />, label: 'Rétention & LTV', desc: 'Maximiser la valeur par client' },
       { id: 'brand', icon: <Megaphone className="w-6 h-6" />, label: 'Autorité & Visibilité', desc: 'Dominer le marché cible' }
     ]
@@ -97,7 +97,7 @@ export const InteractiveQualifier = () => {
             {[
               'Diagnostic stratégique personnalisé', 
               'Projection de revenus basée sur vos données', 
-              'Audit des fuites de votre site actuel'
+              'Analyse des opportunités de votre écosystème'
             ].map((item, i) => (
               <li key={i} className="flex items-center gap-3 text-white/40 text-sm font-light">
                 <div className="w-5 h-5 rounded-full bg-brand-blue/10 flex items-center justify-center">
@@ -187,7 +187,7 @@ export const InteractiveQualifier = () => {
                     </div>
                   </div>
 
-                  <h3 className="text-lg font-display mb-4 text-white/90">Où devons-nous envoyer l'audit détaillé ?</h3>
+                  <h3 className="text-lg font-display mb-4 text-white/90">Où devons-nous envoyer l'étude de performance ?</h3>
                   
                   <form className="space-y-4 mt-auto" onSubmit={(e) => { e.preventDefault(); setIsSuccess(true); }}>
                     <div>

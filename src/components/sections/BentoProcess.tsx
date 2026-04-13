@@ -8,9 +8,16 @@ const STEPS = [
     title: "Attirer",
     label: "INBOUND MARKETING",
     description: "Nous créons du contenu stratégique qui attire vos prospects idéaux — SEO, blog, réseaux sociaux.",
-    header: <div className="flex flex-1 w-full h-full min-h-[8rem] rounded-xl bg-gradient-to-br from-brand-blue/20 to-transparent flex items-center justify-center">
-      <span className="text-6xl font-display text-brand-blue/10">01</span>
-    </div>,
+    header: (
+      <div className="flex flex-1 w-full h-full min-h-[8rem] rounded-xl bg-gradient-to-br from-brand-blue/20 to-transparent flex items-center justify-center relative overflow-hidden">
+        <div className="absolute inset-0 bg-black/40 z-0" />
+        <img 
+          src="/image_3.jpg" 
+          alt="Attirer" 
+          className="w-24 h-24 rounded-full object-cover border-2 border-brand-blue/50 shadow-[0_0_20px_rgba(0,71,204,0.3)] z-10"
+        />
+      </div>
+    ),
     icon: <Search className="h-4 w-4 text-brand-blue" />,
     className: "md:col-span-1 md:row-span-2",
   },
@@ -18,9 +25,16 @@ const STEPS = [
     title: "Convertir",
     label: "LEAD GENERATION",
     description: "Landing pages, formulaires, email marketing et CRM pour transformer vos visiteurs en leads qualifiés.",
-    header: <div className="flex flex-1 w-full h-full min-h-[4rem] rounded-xl bg-brand-blue/5 flex items-center justify-center">
-      <span className="text-4xl font-display text-brand-blue/10">02</span>
-    </div>,
+    header: (
+      <div className="flex flex-1 w-full h-full min-h-[4rem] rounded-xl bg-brand-blue/5 flex items-center justify-center relative overflow-hidden">
+        <div className="absolute inset-0 bg-black/20 z-0" />
+        <img 
+          src="/image_4.jpg" 
+          alt="Convertir" 
+          className="w-20 h-20 rounded-full object-cover border-2 border-brand-blue/50 shadow-[0_0_20px_rgba(0,71,204,0.3)] z-10"
+        />
+      </div>
+    ),
     icon: <PenTool className="h-4 w-4 text-brand-blue" />,
     className: "md:col-span-2 md:row-span-1",
   },
@@ -28,9 +42,16 @@ const STEPS = [
     title: "Fidéliser",
     label: "MARKETING AUTOMATION",
     description: "Workflows automatisés et nurturing pour que vos clients reviennent — et vous recommandent.",
-    header: <div className="flex flex-1 w-full h-full min-h-[4rem] rounded-xl bg-brand-blue/10 flex items-center justify-center">
-      <span className="text-4xl font-display text-brand-blue/10">03</span>
-    </div>,
+    header: (
+      <div className="flex flex-1 w-full h-full min-h-[4rem] rounded-xl bg-brand-blue/10 flex items-center justify-center relative overflow-hidden">
+        <div className="absolute inset-0 bg-black/20 z-0" />
+        <img 
+          src="/image_5.jpg" 
+          alt="Fidéliser" 
+          className="w-20 h-20 rounded-full object-cover border-2 border-brand-blue/50 shadow-[0_0_20px_rgba(0,71,204,0.3)] z-10"
+        />
+      </div>
+    ),
     icon: <Rocket className="h-4 w-4 text-brand-blue" />,
     className: "md:col-span-2 md:row-span-1",
   },
@@ -47,7 +68,7 @@ export const BentoProcess = () => {
             viewport={{ once: true }}
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/5 text-white/60 text-xs uppercase tracking-[0.25em] mb-6"
           >
-            Le Growth Process
+            L'Inbound Infrastructure
           </motion.div>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -66,7 +87,7 @@ export const BentoProcess = () => {
             transition={{ delay: 0.2 }}
             className="text-white/50 font-light leading-relaxed max-w-xl"
           >
-            Nous ne facturons pas à l'heure, mais au résultat. Notre méthodologie propriétaire nous permet de livrer votre moteur de croissance en un temps record.
+            Nous ne facturons pas à l'heure, mais au résultat. Notre méthodologie propriétaire nous permet de livrer votre infrastructure de revenus en un temps record.
           </motion.p>
         </div>
 
@@ -85,10 +106,10 @@ export const BentoProcess = () => {
                   <span className="text-brand-blue-light text-[10px] uppercase tracking-widest">{step.label}</span>
                   <span>{step.title}</span>
                 </div>}
-                description={step.description}
+                description={<div className="line-clamp-3">{step.description}</div>}
                 header={step.header}
                 icon={step.icon}
-                className="h-full border-white/5 bg-white/[0.02] hover:bg-white/[0.04]"
+                className="h-full border-white/10 bg-white/[0.02] hover:bg-white/[0.04]"
               />
               <BorderBeam 
                 size={250} 

@@ -13,7 +13,7 @@ export const ContactForm = ({ onSuccess }: { onSuccess?: () => void }) => {
     <div className="w-full max-w-md mx-auto">
       <div className="mb-10">
         <h2 className="text-3xl font-display font-medium text-white mb-3">Planifier votre entretien</h2>
-        <p className="text-white/40 font-light text-sm">Discutons de votre stratégie de croissance en 15 minutes.</p>
+        <p className="text-white/40 font-light text-sm">Modélisons votre infrastructure de revenus en 15 minutes.</p>
       </div>
 
       <form onSubmit={handleSubmit} className="space-y-6">

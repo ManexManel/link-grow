@@ -3,11 +3,11 @@
 @theme {
   --color-brand-blue: #0047CC;
   --color-brand-blue-light: #1D5FE8;
-  --color-dark-bg: #030308;
-  --color-dark-card: #080812;
+  --color-dark-bg: #0A0A0A;
+  --color-off-white: #F5F5F5;
   
-  --font-display: "Syne", sans-serif;
-  --font-body: "Inter", sans-serif;
+  --font-display: "Cabinet Grotesk", sans-serif;
+  --font-body: "Satoshi", sans-serif;
 
   --spacing-18: 4.5rem;
   --spacing-22: 5.5rem;
@@ -15,14 +15,14 @@
 
 @layer base {
   body {
-    @apply bg-dark-bg text-white font-body antialiased selection:bg-brand-blue/40 selection:text-white/90;
+    @apply bg-dark-bg text-off-white font-body antialiased selection:bg-brand-blue/40 selection:text-white/90;
     margin: 0;
     min-height: 100vh;
     overflow-x: hidden;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    @apply font-display font-medium tracking-tight;
+    @apply font-display font-black tracking-tight;
   }
 
   section {

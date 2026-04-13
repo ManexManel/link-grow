@@ -2,11 +2,9 @@ import { motion } from 'framer-motion';
 import { X, Check, ArrowRight } from 'lucide-react';
 
 const FEATURES = [
-  { label: "Délai de Livraison", old: "3-6 Mois", new: "72 Heures", highlight: true },
-  { label: "Focus Principal", old: "Esthétique / 'Joli'", new: "Revenue / Conversion", highlight: true },
-  { label: "Taux de Conversion", old: "1.5% - 2.8%", new: "12% - 18.5%", highlight: true },
-  { label: "Infrastructure AEO", old: "Inexistante", new: "Native / JSON-LD", highlight: false },
-  { label: "Optimisation Data", old: "Instinctive", new: "Mathématique", highlight: false },
+  { label: "Approche", old: "Publicités intrusives et ignorées.", new: "Attraction via contenu à forte valeur (SEO, Blog).", highlight: true },
+  { label: "Acquisition", old: "Génération de leads à froid (Cold Calling).", new: "Génération de leads qualifiés (Warm Leads).", highlight: true },
+  { label: "Stratégie", old: "ROI difficilement mesurable.", new: "Automatisation et fidélisation mesurables.", highlight: false },
 ];
 
 export const ComparisonSection = () => {
@@ -20,10 +18,10 @@ export const ComparisonSection = () => {
           className="text-center mb-20"
         >
           <h2 className="text-3xl md:text-6xl font-display mb-6 text-white">
-            Pourquoi votre site actuel <br/>
-            <span className="text-brand-blue italic font-light">échoue.</span>
+            Outbound vs <br/>
+            <span className="text-brand-blue italic font-light">Inbound Marketing.</span>
           </h2>
-          <p className="text-white/30 font-light text-lg">La différence entre une carte de visite en ligne et un moteur de vente.</p>
+          <p className="text-white/30 font-light text-lg">La différence entre pourchasser l'attention et générer de la confiance d'expert.</p>
         </motion.div>
 
         <div className="grid md:grid-cols-2 gap-px bg-white/5 border border-white/5 rounded-[3rem] overflow-hidden">
@@ -33,7 +31,7 @@ export const ComparisonSection = () => {
                <div className="w-12 h-12 rounded-full bg-red-500/10 flex items-center justify-center text-red-500">
                   <X className="w-6 h-6" />
                </div>
-               <h3 className="text-2xl font-display text-white/60">Site "Agence" Classique</h3>
+               <h3 className="text-2xl font-display text-white/60">L'ancienne méthode (Outbound)</h3>
             </div>
             
             <div className="space-y-8">
@@ -46,7 +44,7 @@ export const ComparisonSection = () => {
             </div>
             
             <div className="mt-16 p-8 rounded-2xl bg-white/[0.02] border border-white/5 italic text-white/30 text-sm leading-relaxed">
-              "C'est joli, on est contents de l'image de marque, mais on ne sait pas d'où viennent les leads ni pourquoi personne ne booke."
+              "Des budgets publicitaires gaspillés à interrompre des prospects qui n'ont rien demandé."
             </div>
           </div>
 
@@ -60,7 +58,7 @@ export const ComparisonSection = () => {
                <div className="w-12 h-12 rounded-full bg-brand-blue/20 flex items-center justify-center text-brand-blue">
                   <Check className="w-6 h-6" />
                </div>
-               <h3 className="text-2xl font-display text-white">Growth Engine v.2026</h3>
+               <h3 className="text-2xl font-display text-white">Méthode Link & Grow (Inbound)</h3>
             </div>
 
             <div className="space-y-8">
@@ -74,13 +72,13 @@ export const ComparisonSection = () => {
 
             <div className="mt-16 p-8 rounded-2xl bg-brand-blue/10 border border-brand-blue/20 flex flex-col gap-6">
               <p className="text-white text-base font-light leading-relaxed">
-                <span className="text-brand-blue font-bold">Le résultat :</span> Une machine prédictible qui transforme chaque visiteur qualifié en opportunité de closing.
+                <span className="text-brand-blue font-bold">Le résultat :</span> Des prospects qualifiés qui vous recherchent activement parce que vous avez déjà résolu une partie de leurs problèmes.
               </p>
               <button 
-                onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                onClick={() => window.dispatchEvent(new CustomEvent('open-modal'))}
                 className="flex items-center gap-3 text-xs uppercase tracking-widest text-brand-blue font-bold group/btn"
               >
-                Migration en 72h <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-2 transition-transform" />
+                Déployer l'Inbound <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-2 transition-transform" />
               </button>
             </div>
           </div>

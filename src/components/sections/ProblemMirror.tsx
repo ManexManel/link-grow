@@ -14,15 +14,14 @@ export const ProblemMirror = () => {
           className="text-center mb-16 md:mb-24"
         >
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-red-500/20 bg-red-500/5 text-red-500 text-xs uppercase tracking-[0.3em] mb-8 font-display">
-            <ShieldAlert className="w-3.5 h-3.5" /> Le Diagnostic Réel
+            <ShieldAlert className="w-3.5 h-3.5" /> Le Défi Actuel
           </div>
           <h2 className="text-4xl md:text-7xl font-display leading-[1.1] mb-8">
-            Votre site est un <br/>
-            <span className="italic font-light text-brand-blue">tunnel percé.</span>
+            Arrêtez d'interrompre.<br/>
+            <span className="italic font-light text-brand-blue">Commencez à attirer.</span>
           </h2>
           <p className="max-w-2xl mx-auto text-white/40 text-lg md:text-xl font-light leading-relaxed">
-            Vous dépensez des milliers d'euros en SEO, Ads et contenu. Le trafic arrive. 
-            Mais le silence radio de votre boîte mail est assourdissant. Votre site actuel les fait fuir.
+            Le marketing traditionnel (Outbound) coûte de plus en plus cher pour des rendements de plus en plus faibles. Vos prospects ignorent les publicités intrusives. La méthodologie Inbound de Link & Grow transforme cette dynamique : nous créons du contenu de valeur pour que ce soient VOS clients idéaux qui viennent à vous, au moment précis où ils ont besoin de vous.
           </p>
         </motion.div>
 
@@ -30,18 +29,18 @@ export const ProblemMirror = () => {
           {[
             { 
               icon: <Users className="w-8 h-8 text-red-500" />, 
-              title: "Visiteurs Fantômes", 
-              desc: "Ils arrivent, ils lisent, ils repartent. Sans laisser de trace. Votre site ne sait pas capturer l'intention." 
+              title: "Publicités Ignorées", 
+              desc: "Les consommateurs d'aujourd'hui ont développé une \"banner blindness\". Vos messages intrusifs sont tout simplement ignorés." 
             },
             { 
               icon: <TrendingDown className="w-8 h-8 text-red-500" />, 
-              title: "ROI Négatif", 
-              desc: "Chaque euro investi en acquisition est gaspillé si votre infrastructure de conversion n'est pas calibrée." 
+              title: "Coûts Explosifs", 
+              desc: "Le coût d'acquisition client (CAC) sur l'Outbound ne cesse d'augmenter, rognant dramatiquement vos marges." 
             },
             { 
               icon: <ShieldAlert className="w-8 h-8 text-red-500" />, 
-              title: "Obscurité IA", 
-              desc: "ChatGPT et Perplexity ne trouvent aucune donnée structurée à citer. Vous n'existez pas dans le futur du web." 
+              title: "Confiance Zéro", 
+              desc: "Interrompre un prospect pour vendre crée instantanément une friction. Vous commencez la relation commerciale sur la défensive." 
             }
           ].map((item, i) => (
             <motion.div

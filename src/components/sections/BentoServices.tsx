@@ -14,42 +14,88 @@ const SERVICES = [
   {
     title: "Inbound Marketing",
     description: "Stratégie 360° orientée résultats pour attirer vos prospects idéaux.",
-    header: <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl bg-gradient-to-br from-brand-blue/20 to-transparent" />,
-    icon: <LineChart className="h-4 w-4 text-brand-blue" />,
+    header: (
+      <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl overflow-hidden border border-brand-blue/10">
+        <img src="/image_3.jpg" className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" alt="Inbound Focus" />
+      </div>
+    ),
+    icon: <Search className="h-4 w-4 text-brand-blue" />,
     className: "md:col-span-2",
   },
   {
-    title: "Google Ads & PPC",
-    description: "Campagnes performantes et ROI mesurable sur tous vos leviers d'acquisition.",
-    header: <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl bg-gradient-to-br from-brand-blue/10 to-brand-blue/5" />,
-    icon: <BarChart3 className="h-4 w-4 text-brand-blue" />,
+    title: "Google Ads",
+    description: "Visualisation de vos performances en temps réel sur notre tableau de bord data-rich.",
+    header: (
+      <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl overflow-hidden border border-brand-blue/10">
+        <img src="/image_1.png" className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" alt="Google Ads Dashboard" />
+      </div>
+    ),
+    icon: <LineChart className="h-4 w-4 text-brand-blue" />,
     className: "md:col-span-1",
   },
   {
-    title: "SEO & Contenu",
+    title: "Meta Ads (B2B)",
+    description: "Mockups publicitaires impactants conçus pour capter l'attention de vos prospects.",
+    header: (
+      <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl overflow-hidden border border-brand-blue/10">
+        <img src="/media__1776044335874.jpg" className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" alt="Meta Ads Mockup" />
+      </div>
+    ),
+    icon: <Share2 className="h-4 w-4 text-brand-blue" />,
+    className: "md:col-span-1",
+  },
+  {
+    title: "SEO",
     description: "Visibilité organique durable grâce à une autorité sémantique renforcée.",
-    header: <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl bg-gradient-to-br from-brand-blue/5 to-brand-blue/10" />,
-    icon: <Search className="h-4 w-4 text-brand-blue" />,
+    header: (
+      <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl overflow-hidden border border-brand-blue/10">
+         <img src="/image_90f1a1.png" className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" alt="SEO Rocket" />
+      </div>
+    ),
+    icon: <BarChart3 className="h-4 w-4 text-brand-blue" />,
     className: "md:col-span-1",
   },
   {
     title: "Marketing Automation",
     description: "CRM, HubSpot et workflows intelligents pour transformer vos leads en clients.",
-    header: <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl bg-gradient-to-br from-brand-blue/20 to-transparent" />,
+    header: (
+      <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl overflow-hidden border border-brand-blue/10">
+         <img src="/image_90f585.jpg" className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" alt="Automation Dashboard" />
+      </div>
+    ),
     icon: <Workflow className="h-4 w-4 text-brand-blue" />,
     className: "md:col-span-2",
   },
   {
-    title: "Réseaux Sociaux",
-    description: "Engagez votre audience sur Instagram, Facebook et LinkedIn avec impact.",
-    header: <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl bg-gradient-to-br from-brand-blue/10 to-transparent" />,
-    icon: <Share2 className="h-4 w-4 text-brand-blue" />,
+    title: "E-Commerce",
+    description: "Optimisation de vos boutiques en ligne pour maximiser vos ventes et votre croissance.",
+    header: (
+      <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl overflow-hidden border border-brand-blue/10">
+         <img src="/media__1776044335853.jpg" className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" alt="E-Commerce Performance" />
+      </div>
+    ),
+    icon: <Layout className="h-4 w-4 text-brand-blue" />,
     className: "md:col-span-1",
   },
   {
-    title: "Web Design & Dev",
-    description: "Sites haute couture optimisés pour une conversion maximale.",
-    header: <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl bg-gradient-to-br from-brand-blue/5 to-brand-blue/20" />,
+    title: "Génération de Leads",
+    description: "Création de funnels d'acquisition haute performance pour alimenter vos équipes commerciales.",
+    header: (
+      <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl overflow-hidden border border-brand-blue/10">
+         <img src="/image_4.jpg" className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" alt="Lead Generation Mockup" />
+      </div>
+    ),
+    icon: <BarChart3 className="h-4 w-4 text-brand-blue" />,
+    className: "md:col-span-1",
+  },
+  {
+    title: "Web Design",
+    description: "Maquettes de sites web modernes et optimisés pour la conversion.",
+    header: (
+      <div className="flex flex-1 w-full h-full min-h-[6rem] rounded-xl overflow-hidden border border-brand-blue/10">
+         <img src="/media__1776044335822.jpg" className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" alt="Web Design Mockup" />
+      </div>
+    ),
     icon: <Layout className="h-4 w-4 text-brand-blue" />,
     className: "md:col-span-1",
   },
@@ -92,10 +138,10 @@ export const BentoServices = () => {
             >
               <BentoGridItem
                 title={item.title}
-                description={item.description}
+                description={<div className="line-clamp-3">{item.description}</div>}
                 header={item.header}
                 icon={item.icon}
-                className="h-full border-white/5 bg-white/[0.02] hover:bg-white/[0.04]"
+                className="h-full border-white/10 bg-white/[0.02] hover:bg-white/[0.04]"
               />
               <BorderBeam 
                 size={200} 

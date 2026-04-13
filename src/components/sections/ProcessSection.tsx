@@ -5,16 +5,16 @@ import { Search, PenTool, Rocket } from 'lucide-react';
 const STEPS = [
   {
     icon: <Search className="w-6 h-6" />,
-    title: "Diagnostic & Audit",
+    title: "Stratégie Inbound",
     time: "H+0",
-    desc: "Analyse chirurgicale de votre tunnel actuel et identification des fuites de conversion.",
+    desc: "Analyse de votre écosystème et identification des opportunités de revenus.",
     color: "from-blue-600 to-blue-400"
   },
   {
     icon: <PenTool className="w-6 h-6" />,
     title: "Build & Architecture",
     time: "H+24",
-    desc: "Conception de votre moteur de croissance : design haute fidélité et copywriting psychologique.",
+    desc: "Déploiement de votre infrastructure d'acquisition : design premium et copywriting haute performance.",
     color: "from-blue-500 to-indigo-500"
   },
   {
@@ -56,7 +56,7 @@ export const ProcessSection = () => {
                 <span className="text-brand-blue italic font-light font-display">Vitesse maximale.</span>
               </h2>
               <p className="text-white/50 font-light leading-relaxed max-w-sm">
-                Nous ne facturons pas à l'heure, mais au résultat. Notre méthodologie propriétaire nous permet de livrer votre moteur de croissance en un temps record.
+                Nous ne facturons pas à l'heure, mais au résultat. Notre méthodologie propriétaire nous permet de livrer votre infrastructure d'acquisition en un temps record.
               </p>
             </motion.div>
           </div>
